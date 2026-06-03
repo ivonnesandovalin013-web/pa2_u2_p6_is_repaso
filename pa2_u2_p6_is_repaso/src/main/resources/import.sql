@@ -1,0 +1,2 @@
+INSERT INTO profesor(prof_cedula, prof_nombre, prof_apellido, prof_genero, prof_asignatura, prof_sueldo, prof_fecha_ingreso)
+VALUES(nextval('seq_profesor'),'Byron','Sandovalin','M','Matematica',800.0,'2010-02-18');
